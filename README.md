@@ -1,7 +1,27 @@
-# AETHERION update channel
+# AETHERION · Four-layer cinematic synthesizer
 
-![AETHERION plugin interface](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/aetherion/main-35bb5c819afa.png)
+Build a patch from up to four layers. Choose an engine for each one, from analog and wavetable synthesis to granular sound and recorded instruments. Give each layer its own filter, envelope and keyboard range.
 
-This repository is the public channel for signed AETHERION version metadata. Installer access is managed through Truevined.
+[Explore AETHERION on Truevined](https://www.truevined.com/plugins/aetherion)
 
-The first manifest will appear here after its installer and download route pass release verification.
+![AETHERION sound page with layer controls, modulation controls and keyboard.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/aetherion/main-35bb5c819afa.png)
+
+## Build a pad that keeps moving
+
+1. Use **Sounds** to preview a recording on a note or a chord. Load it into layer A and check which keys have recorded samples.
+2. Choose **Wavetable** for layer B. Give it a slower amp attack so the recording speaks first.
+3. In the modulation matrix, route Macro 1 to **Layer B Cutoff**. Turn it while holding a chord to bring the brighter layer forward.
+
+![AETHERION browser showing recorded sound packs in the sound library.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/aetherion/library-a9c07a9e894c.png)
+
+Some presets depend on separate sound packs. In **Library**, choose **Install pack files** for the matching `.aepack`. Open **Credits** for its sources, license and modifications.
+
+## Installation and activation
+
+AETHERION runs as a VST3 plug-in or desktop app on Windows 10 and 11 x64 with Microsoft Edge WebView2. Check [Truevined](https://www.truevined.com/plugins/aetherion) for installer availability. Sign in with the account used for purchase to access owner downloads and activation. When prompted, enter the activation code in the plug-in’s **About** panel.
+
+## Signed updates
+
+[GitHub Releases](https://github.com/canadianeagle/aetherion-updates/releases) carries the Ed25519-signed `update-windows-x64.json` manifest. It identifies the version, installer size, SHA-256 checksum and publisher certificate fingerprint. Truevined manages installer access separately. This public channel contains release metadata only.
+
+Choose **Watch → Custom → Releases** on GitHub to follow new versions.
