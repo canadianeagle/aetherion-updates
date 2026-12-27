@@ -22,6 +22,6 @@ AETHERION runs as a VST3 plug-in or desktop app on Windows 10 and 11 x64 with Mi
 
 ## Signed updates
 
-[GitHub Releases](https://github.com/canadianeagle/aetherion-updates/releases) carries the Ed25519-signed `update-windows-x64.json` manifest. It identifies the version, installer size, SHA-256 checksum and publisher certificate fingerprint. Truevined manages installer access separately. This public channel contains release metadata only.
+[GitHub Releases](https://github.com/canadianeagle/aetherion-updates/releases) carries the Ed25519-signed `update-windows-x64.json` manifest. It identifies the version, installer size and SHA-256 checksum. The installer for version 1.2.5 is unsigned. Its manifest records a null publisher certificate fingerprint, so Windows may show an unknown publisher warning. Truevined manages installer access separately. This public channel contains release metadata only.
 
 Choose **Watch → Custom → Releases** on GitHub to follow new versions.
