@@ -10,7 +10,7 @@ Build a patch from up to four layers. Choose an engine for each one, from analog
 
 [Listen to AETHERION on Truevined](https://www.truevined.com/plugins/aetherion#plugin-demos) · [Free WAV and SFZ packs](https://www.truevined.com/plugins/aetherion#plugin-packs)
 
-[Download the Windows x64 setup · 1.2.6](https://github.com/canadianeagle/aetherion-updates/releases/download/installer-v1.2.6/AETHERION-1.2.6-Windows-Setup.exe) for free. [Get a license on Truevined](https://www.truevined.com/plugins/aetherion) to unlock processing. The setup is unsigned and Windows may display an unknown publisher warning.
+[Download the Windows x64 setup · 1.2.6](https://github.com/canadianeagle/aetherion-updates/releases/download/installer-v1.2.6/AETHERION-1.2.6-Windows-Setup.exe) for free. An activation code unlocks processing. Check [license availability on Truevined](https://www.truevined.com/plugins/aetherion) before installing. The setup is unsigned and Windows may display an unknown publisher warning.
 
 **Setup SHA-256** `2d4879f975830b691f277241561244e481dd93b310e469d65c3beef416e90f72`
 
