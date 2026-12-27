@@ -6,6 +6,14 @@ Build a patch from up to four layers. Choose an engine for each one, from analog
 
 ![AETHERION sound page with layer controls, modulation controls and keyboard.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/aetherion/main-35bb5c819afa.png)
 
+## Listen and download
+
+[Listen to AETHERION on Truevined](https://www.truevined.com/plugins/aetherion#plugin-demos) · [Free WAV and SFZ packs](https://www.truevined.com/plugins/aetherion#plugin-packs)
+
+[Download the Windows x64 setup · 1.2.6](https://github.com/canadianeagle/aetherion-updates/releases/download/installer-v1.2.6/AETHERION-1.2.6-Windows-Setup.exe) for free. [Get a license on Truevined](https://www.truevined.com/plugins/aetherion) to unlock processing. The setup is unsigned and Windows may display an unknown publisher warning.
+
+**Setup SHA-256** `2d4879f975830b691f277241561244e481dd93b310e469d65c3beef416e90f72`
+
 ## Build a pad that keeps moving
 
 1. Use **Sounds** to preview a recording on a note or a chord. Load it into layer A and check which keys have recorded samples.
@@ -18,10 +26,10 @@ Some presets depend on separate sound packs. In **Library**, choose **Install pa
 
 ## Installation and activation
 
-AETHERION runs as a VST3 plug-in or desktop app on Windows 10 and 11 x64 with Microsoft Edge WebView2. Check [Truevined](https://www.truevined.com/plugins/aetherion) for installer availability. Sign in with the account used for purchase to access owner downloads and activation. When prompted, enter the activation code in the plug-in’s **About** panel.
+AETHERION runs as a VST3 plug-in or desktop app on Windows 10 and 11 x64 with Microsoft Edge WebView2. Sign in with the account used for purchase to access owner downloads and activation. When prompted, enter the activation code in the plug-in’s **About** panel.
 
 ## Signed updates
 
-[GitHub Releases](https://github.com/canadianeagle/aetherion-updates/releases) carries the Ed25519-signed `update-windows-x64.json` manifest. It identifies the version, installer size and SHA-256 checksum. The installer for version 1.2.5 is unsigned. Its manifest records a null publisher certificate fingerprint, so Windows may show an unknown publisher warning. Truevined manages installer access separately. This public channel contains release metadata only.
+[GitHub Releases](https://github.com/canadianeagle/aetherion-updates/releases) carries the Ed25519-signed `update-windows-x64.json` manifest. It identifies the version, installer size and SHA-256 checksum. The installer for version 1.2.5 is unsigned. Its manifest records a null publisher certificate fingerprint, so Windows may show an unknown publisher warning. The signed update channel and the public setup use separate release tags. Compare the downloaded setup with the checksum above.
 
 Choose **Watch → Custom → Releases** on GitHub to follow new versions.
