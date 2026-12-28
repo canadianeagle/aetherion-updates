@@ -6,11 +6,13 @@ Build a patch from up to four layers. Choose an engine for each one, from analog
 
 ![AETHERION sound page with layer controls, modulation controls and keyboard.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/aetherion/main-35bb5c819afa.png)
 
-## Listen and download
+## Listen and browse sound packs
 
-[Listen to AETHERION on Truevined](https://www.truevined.com/plugins/aetherion#plugin-demos) · [Free WAV and SFZ packs](https://www.truevined.com/plugins/aetherion#plugin-packs)
+[Listen to AETHERION on Truevined](https://www.truevined.com/plugins/aetherion#plugin-demos) · [Browse sound packs](https://www.truevined.com/plugins/aetherion#plugin-packs)
 
-[Download the Windows x64 setup · 1.2.6](https://github.com/canadianeagle/aetherion-updates/releases/download/installer-v1.2.6/AETHERION-1.2.6-Windows-Setup.exe) for free. An activation code unlocks processing. Check [license availability on Truevined](https://www.truevined.com/plugins/aetherion) before installing. The setup is unsigned and Windows may display an unknown publisher warning.
+Audio previews are public. Downloading full WAV and SFZ archives requires a qualifying plugin purchase.
+
+[Download the Windows x64 setup · 1.2.6](https://github.com/canadianeagle/aetherion-updates/releases/download/installer-v1.2.6/AETHERION-1.2.6-Windows-Setup.exe) for free. An activation code unlocks processing. New licenses are currently unavailable. Check [license availability on Truevined](https://www.truevined.com/plugins/aetherion) before installing. The setup is unsigned and Windows may display an unknown publisher warning.
 
 **Setup SHA-256** `2d4879f975830b691f277241561244e481dd93b310e469d65c3beef416e90f72`
 
